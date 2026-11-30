@@ -1,0 +1,1 @@
+# salla-to-woocommerce-redirect-map
